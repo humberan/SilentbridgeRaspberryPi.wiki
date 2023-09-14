@@ -15,7 +15,7 @@ Silentbridge is a tool for bypassing wired port security. As such, it is meant t
 There are many ways to configure a leave-behind device, but for Silentbridge to run correctly your implementation must have the following features:
 
 - a reliable side channel interface such as an LTE modem 
-- the ability to call home to a C2 server (see: [Software Setup](https://github.com/s0lst1c3/silentbridge/wiki/Software-Setup))
+- the ability to call home to a C2 server (see: [Software Setup](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Software-Setup))
 
 We document each of these features in the sections that follow. 
 
