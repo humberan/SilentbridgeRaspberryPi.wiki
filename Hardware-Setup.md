@@ -25,7 +25,7 @@ Additionally, the the leave-behind device must equipped with the following netwo
 - **upstream** — the interface that Is used to connect the device with the authenticator
 - **sidechannel** — The sidechannel interface is used to establish the egress channel described in SECTION.
 
-If you want to use Silentbridge to bypass 802.1x-2010 (or simply want to make your device extra stealthy) you'll need to equip your device with mechanical Ethernet splitters as described in [Hardware Setup](https://github.com/s0lst1c3/silentbridge/wiki/Hardware-Setup).
+If you want to use Silentbridge to bypass 802.1x-2010 (or simply want to make your device extra stealthy) you'll need to equip your device with mechanical Ethernet splitters as described in [Hardware Setup](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Hardware-Setup#device-configuration-b---advanced-configuration-with-mechanical-bypass).
 
 Your device should implement the configuration shown in the diagram below (although don't worry about the transparent bridge, since this gets implemented in software by silentbridge).
 
