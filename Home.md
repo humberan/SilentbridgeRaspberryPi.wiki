@@ -18,7 +18,7 @@ Silentbridge is a toolkit for quickly bypassing 802.1x port security first prese
 
 
 ## Getting Started
-To get started with silentbridge, check out [Software Setup](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Software-Setup) and [Hardware Setup](https://github.com/s0lst1c3/silentbridge/wiki/Hardware-Setup) for software and hardware installation instructions.
+To get started with silentbridge, check out [Software Setup](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Software-Setup) and [Hardware Setup](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Hardware-Setup) for software and hardware installation instructions.
 
 This document contains two sets of instructions for configuring a device to use silentbridge. The first set of instructions is for defeating 802.1x-2004, which should cover the vast majority of pentesting scenarios. This first set of instructions is intended to allow users to get up and running quickly with minimal effort. The second set of instructions is for setting up a device that can use silentbridge to bypass 802.1x-2010. This instruction set intended for users who care comfortable with assembling electronics equipment.
 
