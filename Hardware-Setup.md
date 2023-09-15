@@ -21,16 +21,16 @@ There are many ways to configure a leave-behind device, but for Silentbridge to 
 
 We document each of these features in the sections that follow. 
 
-Additionally, the leave-behind device must equipped with the following network interfaces:
+Additionally, the leave-behind device must be equipped with the following network interfaces:
 
 - **PHY** —  the interface that is used to connect the device with the supplicant
 - **upstream** — the interface that is used to connect the device with the authenticator
-- **sidechannel** — The sidechannel interface is used to establish the egress channel described in SECTION.
+- **sidechannel** — The sidechannel interface is used to establish the egress channel.
 
 
 Your device should implement the configuration shown in the diagram below (although don't worry about the transparent bridge, since this gets implemented in software by silentbridge).
 
-![Basic Configuration](https://github.com/s0lst1c3/readme-images/raw/master/basic-configuration-2.png)
+![basic-configuration-2](https://github.com/humberan/SilentbridgeRaspberryPi/assets/107180355/70d525d0-b38f-4a8d-b30a-5fc050f223ae)
 
 ### Establishing a Side Channel
 
