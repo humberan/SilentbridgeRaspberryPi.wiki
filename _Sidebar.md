@@ -9,8 +9,6 @@
 
 [[Software Setup]]
 
-[[Device Placement]]
-
 # Usage Instructions
 
 [[ Classic 802.1x Bypass ]]
