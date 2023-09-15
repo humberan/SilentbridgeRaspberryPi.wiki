@@ -3,11 +3,13 @@ Original toolkit by Gabriel Ryan ([@s0lst1c3](https://twitter.com/s0lst1c3)) @ S
 
 This version is an implementation and update of the toolkit for a RaspberryPi 3 running Rasperrypi OS that focus mainly on attacks designed to bypass 802.1X-2004. The attacks on 802.1X-2010 have not been tested.
 
-For the original project pleae refer to [Silentbridge](https://github.com/s0lst1c3/silentbridge).
+For the original project please refer to [Silentbridge](https://github.com/s0lst1c3/silentbridge) and for the original wiki refer to [SilentbridgeWiki](https://github.com/s0lst1c3/silentbridge/wiki).
+
+This Wiki is a detailed documentation on how to use the toolkit, but also of the changes made to the original project.
 
 ## Overview
 
-Silentbridge is a toolkit for quickly bypassing 802.1x port security first presented at DEF CON 26. It improves upon existing techniques for bypassing 802.1x-2004, and some new techniques for attacking both 802.1x-2004 and 802.1x-2010 via their authentication process.
+Silentbridge is a toolkit for quickly bypassing 802.1x port security, first presented at DEF CON 26. It improves upon existing techniques for bypassing 802.1x-2004, and some new techniques for attacking both 802.1x-2004 and 802.1x-2010 via their authentication process.
 
 
 | Technique | Description| Defeats 802.1x-2004 | Defeats 802.x-2010  / MACSEC|
@@ -21,8 +23,6 @@ Silentbridge is a toolkit for quickly bypassing 802.1x port security first prese
 
 ## Getting Started
 To get started with silentbridge, check out [Software Setup](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Software-Setup) and [Hardware Setup](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Hardware-Setup) for software and hardware installation instructions.
-
-This document contains two sets of instructions for configuring a device to use silentbridge. The first set of instructions is for defeating 802.1x-2004, which should cover the vast majority of pentesting scenarios. This first set of instructions is intended to allow users to get up and running quickly with minimal effort. The second set of instructions is for setting up a device that can use silentbridge to bypass 802.1x-2010. This instruction set intended for users who care comfortable with assembling electronics equipment.
 
 Once you have silentbridge up and running, check out the following sections for usage instructions:
 - [Classic 802.1x Bypass](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Classic-802.1x-Bypass)
