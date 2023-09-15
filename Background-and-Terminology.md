@@ -25,9 +25,9 @@ To do this, we introduce the rogue device directly between the authenticator and
 
 The rogue device has at least 2 but most likely 3 interfaces. We call them PHY, UPSTREAM, SIDECHANNEL.
 
-*PHY*: This interface refers to the interface of the rogue device that is linked to the supplicant.
+**PHY**: This interface refers to the interface of the rogue device that is linked to the supplicant.
 
-*UPSTREAM*: This is the interface connected to the authenticator.
+**UPSTREAM**: This is the interface connected to the authenticator.
 
-*SIDECHANNEL*: If used remotely, this interface is the one you'll use to access the Raspberry Pi. 
+**SIDECHANNEL**: If used remotely, this interface is the one you'll use to access the Raspberry Pi. 
 
