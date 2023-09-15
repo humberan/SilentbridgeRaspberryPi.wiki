@@ -1,7 +1,9 @@
 # Silentbridge
 Original toolkit by Gabriel Ryan ([@s0lst1c3](https://twitter.com/s0lst1c3)) @ SpecterOps (gryan@specterops.io).
 
-This version is an implementation and update of the toolkit for a RaspberryPi 3 running Rasperrypi OS that focus mainly on attacks design to bypass 802.1X-2004. The attacks on 802.1X-2010 have not been tested.
+This version is an implementation and update of the toolkit for a RaspberryPi 3 running Rasperrypi OS that focus mainly on attacks designed to bypass 802.1X-2004. The attacks on 802.1X-2010 have not been tested.
+
+For the original project pleae refer to [Silentbridge](https://github.com/s0lst1c3/silentbridge).
 
 ## Overview
 
@@ -23,8 +25,8 @@ To get started with silentbridge, check out [Software Setup](https://github.com/
 This document contains two sets of instructions for configuring a device to use silentbridge. The first set of instructions is for defeating 802.1x-2004, which should cover the vast majority of pentesting scenarios. This first set of instructions is intended to allow users to get up and running quickly with minimal effort. The second set of instructions is for setting up a device that can use silentbridge to bypass 802.1x-2010. This instruction set intended for users who care comfortable with assembling electronics equipment.
 
 Once you have silentbridge up and running, check out the following sections for usage instructions:
-- [Classic 802.1x Bypass](https://github.com/s0lst1c3/silentbridge/wiki/Classic-802.1x-Bypass)
-- [Rogue Gateway Attack](https://github.com/s0lst1c3/silentbridge/wiki/Rogue-Gateway-Attack)
-- [Bait n Switch Attack](https://github.com/s0lst1c3/silentbridge/wiki/Bait-n-Switch-Attack)
-- [Auth Analyzer and EAP Forced Reauthentication Attack](https://github.com/s0lst1c3/silentbridge/wiki/Auth-Analyzer-and-EAP-Forced-Reauthentication-Attack)
-- [Extended Command Line Reference](https://github.com/s0lst1c3/silentbridge/wiki/Extended-Command-Line-Reference)
+- [Classic 802.1x Bypass](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Classic-802.1x-Bypass)
+- [Rogue Gateway Attack](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Rogue-Gateway-Attack)
+- [Bait n Switch Attack](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Bait-n-Switch-Attack)
+- [Auth Analyzer and EAP Forced Reauthentication Attack](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Auth-Analyzer-and-EAP-Forced-Reauthentication-Attack)
+- [Extended Command Line Reference](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Extended-Command-Line-Reference)
