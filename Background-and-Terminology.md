@@ -8,30 +8,24 @@ We recommend that users have a basic understanding of how 802.1x and EAP work in
 - Authentication Server - The host that runs software that implements RADIUS or some other Authorization, Authentication, and Accounting (AAA) protocol.
 - Supplicant - The authorized device that is currently connected to the authenticator. Usually a workstation, printer, etc.
 
-![Figure 1](https://raw.githubusercontent.com/s0lst1c3/readme-images/master/8021x-overview.png)
+![8021x-overview](https://github.com/humberan/SilentbridgeRaspberryPi/assets/107180355/00887995-ab44-4b88-a6c2-81aefeac4a7c)
+
 
 The goal of any 802.1x bypass is to be able to connect a rogue device to an authenticated network via the authenticator, in order to interact both passively and dynamically with the network.
 
-### 802.1x Bypass Options
+### 802.1x Bypass Setup
 
-The goal of any 802.1x bypass is to be able to connect a rogue device to an authenticated network via the authenticator, in order to interact both passively and dynamically with the network. There are two ways to do this:
+The goal of any 802.1x bypass is to be able to connect a rogue device to an authenticated network via the authenticator, in order to interact both passively and dynamically with the network.
 
-**Option 1** 
+To do this, we introduce the rogue device directly between the authenticator and the supplicant, as shown in the diagram below. This style of bypass is essentially a Man-In-The-Middle (MITM). The rogue device sits transparently on the wire, providing the attacker with the ability to sniff traffic. 
 
-*Effective against: 802.x-2004, 802.1x-2001*
+![bypass-a](https://github.com/humberan/SilentbridgeRaspberryPi/assets/107180355/6e3cb05f-245c-454e-b9e1-3b22e33c96d6)
 
-Our first option is to introduce the rogue device directly between the authenticator and the supplicant, as shown in the diagram below. This style of bypass is essentially a Man-In-The-Middle (MITM). The rogue device sits transparently on the wire, providing the attacker with the ability to sniff traffic. More sophisticated implementations of this style of attack allow the attacker to interact with the network as well.
+### Important Terminology used in the project.
 
-To use Silentbridge to perform this style of attack, please refer to [Classic 802.1x Bypass](https://github.com/s0lst1c3/silentbridge/wiki/Classic-802.1x-Bypass).
+The rogue device has at least 2 but most likely 3 interfaces. We call them PHY, UPSTREAM, SIDECHANNEL.
 
-![Opiton 1](https://github.com/s0lst1c3/readme-images/raw/master/bypass-a.png)
-
-
-**Option 2**
-
-*Effective against: 802.1x-2010, 802.x-2004, 802.1x-2001*
-
-The second option is to find a way to connect our rogue device directly to the network, as shown in the diagram below. To use Silentbridge to perform this style of attack, please refer to [Bait n Switch Attack](https://github.com/s0lst1c3/silentbridge/wiki/Bait-n-Switch-Attack) and [Auth Analyzer and EAP Forced Reauthentication Attack](https://github.com/s0lst1c3/silentbridge/wiki/Auth-Analyzer-and-EAP-Forced-Reauthentication-Attack).
-
-![Opiton 1](https://github.com/s0lst1c3/readme-images/raw/master/bypass-b.png)
+*PHY*: This interface refers to the interface of the rogue device that is linked to the supplicant.
+*UPSTREAM*: This is the interface connected to the authenticator.
+*SIDECHANNEL*: If used remotely, this interface is the one you'll use to access the Raspberry Pi. 
 
