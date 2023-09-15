@@ -5,7 +5,7 @@ There are originaly two ways to configure a device to use silentbridge:
 - Device Configuration A - Basic Configuration
 - Device Configuration B - Advanced Configuration With Mechanical Bypass and Passive Ethernet Tap
 
-Only configuration A will be describded in this wiki, for more details on configuration B check the [original wiki](https://github.com/s0lst1c3/silentbridge/wiki)
+Only configuration A will be described in this wiki, for more details on configuration B check the [original wiki](https://github.com/s0lst1c3/silentbridge/wiki)
 
 ### Device Configuration A - Basic Configuration
 *Effective against: 802.x-2004, 802.1x-2001*
@@ -28,7 +28,7 @@ Additionally, the leave-behind device must be equipped with the following networ
 - **sidechannel** — The sidechannel interface is used to establish the egress channel.
 
 
-Your device should implement the configuration shown in the diagram below (although don't worry about the transparent bridge, since this gets implemented in software by silentbridge).
+Your device should implement the configuration shown in the diagram below (although, don't worry about the transparent bridge, since this gets implemented in software by silentbridge).
 
 ![basic-configuration-2](https://github.com/humberan/SilentbridgeRaspberryPi/assets/107180355/70d525d0-b38f-4a8d-b30a-5fc050f223ae)
 
