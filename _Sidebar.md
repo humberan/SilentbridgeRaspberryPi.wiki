@@ -1,8 +1,8 @@
 # Overview
 [[Home]]
 
-# Background & Terminology
-[[Background and Terminology]]
+# Device Placement and Terminology
+[[Device Placement and Terminology]]
 
 # Getting Started
 [[Hardware Setup]]
