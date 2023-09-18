@@ -22,7 +22,7 @@ You can remove old certificates by executing the following command in /certs:
 ### Rogue Gateway - Device Configuration A
 Begin by performing a classic 802.1x bypass as described in [Classic 802.1x Bypass](https://github.com/s0lst1c3/silentbridge/wiki/Classic-802.1x-Bypass).
 
-Then, use tcpdump to passively sniff the following data points:
+Then, use tcpdump to passively sniff the following data points (see [Tips](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Tips-to-gather-IP-and-MAC-addresses)):
 - supplicant MAC address
 - switch MAC address
 - subnet netmask
