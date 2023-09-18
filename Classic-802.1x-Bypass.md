@@ -5,15 +5,13 @@ The classic 802.1x bypass is by far the simplest to perform, and is effective ag
 
 ### Step 1 - Passive Bypass
 
-Begin connecting your rogue device between the supplicant and authenticator as described in [Device Placement](https://github.com/s0lst1c3/silentbridge/wiki/Device-Placement).
+Begin by connecting your rogue device between the supplicant and authenticator as depicted on the following figure.
+
+![bypass-a](https://github.com/humberan/SilentbridgeRaspberryPi/assets/107180355/bfbbe4d0-f349-4f1d-9e12-b4e5caaf92c1)
+
 
 Then, connect to your device using your side channel (see: [Software Setup](https://github.com/s0lst1c3/silentbridge/wiki/Device-Placement)).
 
-If you are using Device Configuration B, make sure both splitters are in the "connect" position by running the --splitterctl command:
-
-_skip this if you are not using Device Configuration B_
-
-`./silentbridge --splitterctl --upstream-splitter connect --phy-splitter connect`
 
 Next, use the --create-bridge command to create a simple transparent bridge:
 
@@ -32,6 +30,12 @@ First, use tcpdump to gather the following data points:
 - IP address of supplicant
 - MAC address of supplicant
 - MAC address of switch
+
+One way to gather the supplicant's MAC address and IP address is to filter only unicast packets. Either source or destination is the supplicant.
+
+An easy way to get the switch's MAC address is to intercept an EAP authentication exchange between the supplicant and the authenticator.
+
+There's no direct way to get the default gateway's MAC address. Analysing ARP packets proved to be the quickest way to get this information.
 
 Then, use the --add-interaction flag to add network interaction to your bridge:
 
