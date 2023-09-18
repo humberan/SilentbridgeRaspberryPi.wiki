@@ -31,11 +31,7 @@ First, use tcpdump to gather the following data points:
 - MAC address of supplicant
 - MAC address of switch
 
-One way to gather the supplicant's MAC address and IP address is to filter only unicast packets. Either source or destination is the supplicant.
-
-An easy way to get the switch's MAC address is to intercept an EAP authentication exchange between the supplicant and the authenticator.
-
-There's no direct way to get the default gateway's MAC address. Analysing ARP packets proved to be the quickest way to get this information.
+See [Tips to gather IP and MAC addresses](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Tips-to-gather-IP-and-MAC-addresses)
 
 Then, use the --add-interaction flag to add network interaction to your bridge:
 
