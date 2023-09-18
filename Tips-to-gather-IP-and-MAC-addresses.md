@@ -4,4 +4,4 @@ One way to gather the supplicant's MAC address and IP address is to filter only 
 
 An easy way to get the switch's MAC address is to intercept an EAP authentication exchange between the supplicant and the authenticator.
 
-There's no direct way to get the default gateway's MAC address. Analysing ARP packets proved to be the quickest way to get this information.
+There's no direct way to get the default gateway's MAC or IP address. Analysing ARP packets proved to be the quickest way to get this information.
