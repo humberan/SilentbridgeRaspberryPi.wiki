@@ -5,9 +5,9 @@ The classic 802.1x bypass is by far the simplest to perform, and is effective ag
 
 ### Step 1 - Passive Bypass
 
-Begin by connecting your rogue device between the supplicant and authenticator as depicted on the following figure.
+Begin by connecting your rogue device between the supplicant and authenticator as describded in [Device Placement](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Device-Placement-and-Terminology).
 
-![bypass-a](https://github.com/humberan/SilentbridgeRaspberryPi/assets/107180355/bfbbe4d0-f349-4f1d-9e12-b4e5caaf92c1)
+
 
 
 Then, connect to your device using your side channel (see: [Software Setup](https://github.com/s0lst1c3/silentbridge/wiki/Device-Placement)).
