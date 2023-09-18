@@ -1,4 +1,4 @@
-## Background & Terminology
+## Device Placement and Terminology
 
 ### EAP & 802.1x
 
