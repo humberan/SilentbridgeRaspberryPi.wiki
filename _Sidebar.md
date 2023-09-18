@@ -20,3 +20,7 @@
 [[ Auth Analyzer and EAP Forced Reauthentication Attack ]]
 
 [[ Extended Command Line Reference ]]
+
+# Tips
+
+[[ Tips to gather IP and MAC addresses ]]
