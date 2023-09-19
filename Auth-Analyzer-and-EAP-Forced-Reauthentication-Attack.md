@@ -6,7 +6,7 @@ Silentbridge can automatically detect the type of EAP method used by the target 
 
 ### Active Auth Analyzer
 
-To use the Active Auth Analyzer, begin by performing a classic 802.1x bypass, as described in [Classic 802.1x Bypass](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Classic-802.1x-Bypass).
+To use the Active Auth Analyzer, begin by performing a classic 802.1x bypass, as described in [Classic 802.1x Bypass](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Classic-802.1x-Bypass) (Only passive bypass is needed).
 
 Then, use tcpdump to passively sniff the MAC address of the supplicant. 
 
