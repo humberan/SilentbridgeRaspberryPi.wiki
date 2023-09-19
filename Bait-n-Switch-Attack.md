@@ -12,14 +12,14 @@ The Bait n Switch attack uses the following steps give you access to the network
 
 In essence, the Bait n Switch attack silently swaps the authorized device with the attacker's rogue device. Since this attack will cause a temporary denial of service for the authorized device, it is best to perform it during off hours during which the authorized device is not likely to be in use.
 
-Begin connecting your rogue device between the supplicant and authenticator as described in [Device Placement](https://github.com/s0lst1c3/silentbridge/wiki/Device-Placement).
+Begin connecting your rogue device between the supplicant and authenticator as described in [Device Placement](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Device-Placement-and-Terminology).
 
-Next, connect to your device using your side channel (see: [Software Setup](https://github.com/s0lst1c3/silentbridge/wiki/Software-Setup)).
+Next, connect to your device using your side channel (see: [Software Setup](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Software-Setup)).
 
-Then, follow the instruction set below that is relevant to your device's configuration:
+Then, follow the instruction set below :
 
-### Bait n Switch - Device Configuration A
-Begin by performing a classic 802.1x bypass as described in [Classic 802.1x Bypass](https://github.com/s0lst1c3/silentbridge/wiki/Classic-802.1x-Bypass).
+### Bait n Switch
+Begin by performing a classic 802.1x bypass as described in [Classic 802.1x Bypass](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Classic-802.1x-Bypass)(only the passif bypass is needed). 
 
 Then, use tcpdump to passively sniff the following data points:
 
@@ -28,28 +28,13 @@ Then, use tcpdump to passively sniff the following data points:
 - subnet netmask
 - gateway IP
 
-Then, use the --bait-n-switch command to perform the Bait n Switch attack: 
-
-`./silentbridge --bait-n-switch --upstream eno1 --gw-ip 192.168.1.1 --client-mac 38:60:77:d0:ef:0b --phy eno2 --netmask 255.255.255.0 --client-ip 192.168.1.93 --wired-conf wired.conf `
-
-You'll need to use the --wired-conf flag to provide silentbridge with a valid wpa_supplicant configuration file containing your stolen EAP credentials for the Bait n Switch to work. Example wpa_supplicant configuration files have been provided in the 'sample-wpa-supplicant-configs' directory of the project repo.
-
-### Bait n Switch - Device Configuration B
-
-Begin by using the --splitterctl command to make sure that both splitters are in the "bypass" position:
-
-`./silentbridge --splitterctl --upstream-splitter bypass --phy-splitter bypass`
-
-Next, use tcpdump to sniff traffic on the interfaces connected to the device's passive tap. Gather the following data points:
-
-- supplicant MAC address
-- supplicant IP address
-- subnet netmask
-- gateway IP
+see [tips](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Tips-to-gather-IP-and-MAC-addresses).
 
 Then, use the --bait-n-switch command to perform the Bait n Switch attack: 
 
-`./silentbridge --bait-n-switch --upstream eno1 --gw-ip 192.168.1.1 --client-mac 38:60:77:d0:ef:0b --phy eno2 --netmask 255.255.255.0 --client-ip 192.168.1.93 --wired-conf wired.conf ` --use-splitters
+`./silentbridge --bait-n-switch --upstream eno1 --gw-ip 192.168.1.1 --client-mac 38:60:77:d0:ef:0b --phy eno2 --netmask 255.255.255.0 --client-ip 192.168.1.93 --wired-conf wired.conf --bridge br0 `
 
 You'll need to use the --wired-conf flag to provide silentbridge with a valid wpa_supplicant configuration file containing your stolen EAP credentials for the Bait n Switch to work. Example wpa_supplicant configuration files have been provided in the 'sample-wpa-supplicant-configs' directory of the project repo.
+
+
 
