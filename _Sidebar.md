@@ -26,3 +26,9 @@
 # Tips
 
 [[ Tips to gather IP and MAC addresses ]]
+
+# Changes made and improvements idea
+
+[[ Changes Made ]]
+
+[[ Improvement idea ]]
