@@ -12,7 +12,7 @@ Then, use tcpdump to passively sniff the MAC address of the supplicant.
 
 Finally, use the --analyze-auth-active flag to perform an EAP Forced Reauthentication Attack and analyze the resulting authentication process:
 
-`./silentbridge --client-mac 38:60:77:d0:ef:0b --upstream eno1` --analyze-auth-active
+`./silentbridge --client-mac 38:60:77:d0:ef:0b --upstream eno1 --analyze-auth-active`
 
 Silentbridge will send spoofed EAPOL-Start frames to the authenticator as if they came from the supplicant. This tricks the authenticator into forcing the supplicant to reauthenticate. As the supplicant reauthenticates, silentbridge analyzes the reauthentication attempt to determine the authentication type in use (shoutout to REFERENCE for the original analysis logic). 
 
