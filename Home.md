@@ -28,5 +28,5 @@ Once you have silentbridge up and running, check out the following sections for 
 - [Rogue Gateway Attack](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Rogue-Gateway-Attack)
 - [Bait n Switch Attack](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Bait-n-Switch-Attack)
 - [Auth Analyzer and EAP Forced Reauthentication Attack](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Auth-Analyzer-and-EAP-Forced-Reauthentication-Attack)
--[Reset](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Reset)
+- [Reset](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Reset)
 - [Extended Command Line Reference](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Extended-Command-Line-Reference)
