@@ -19,6 +19,8 @@
 
 [[ Auth Analyzer and EAP Forced Reauthentication Attack ]]
 
+[[ Reset ]]
+
 [[ Extended Command Line Reference ]]
 
 # Tips
