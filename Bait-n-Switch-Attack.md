@@ -1,5 +1,6 @@
 ## Bait n Switch Attack
-_Effective against: 802.1x-2010 (Device Configuration B only), 802.1x-2004, 802.1x-2001_
+_Effective against:  802.1x-2004, 802.1x-2001_
+
 Once you have obtained a set of RADIUS credentials using the Rogue Gateway Attack (see SECTION), you can use them to authenticate with the network. In order to avoid tripping port security, we recommend you do this using a Bait n Switch attack.
 
 The Bait n Switch attack uses the following steps give you access to the network without tripping port security:
@@ -19,7 +20,7 @@ Next, connect to your device using your side channel (see: [Software Setup](http
 Then, follow the instruction set below :
 
 ### Bait n Switch
-Begin by performing a classic 802.1x bypass as described in [Classic 802.1x Bypass](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Classic-802.1x-Bypass)(only the passif bypass is needed). 
+Begin by performing a classic 802.1x bypass as described in [Classic 802.1x Bypass](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Classic-802.1x-Bypass) (only the passif bypass is needed). 
 
 Then, use tcpdump to passively sniff the following data points:
 
