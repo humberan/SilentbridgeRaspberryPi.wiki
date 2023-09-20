@@ -37,3 +37,8 @@ When finished, hit CTRL+C to terminate the attack. Then use the --reset command 
 FOr exemple:
 
 `./silentbridge --reset --bridge br0 --upstream eno1 --phy eno2`
+
+### Hostapd configuration file
+
+The configuration file for the hostapd is located in /tmp/hostapd-wpe.conf
+
