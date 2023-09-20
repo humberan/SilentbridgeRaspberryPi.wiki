@@ -3,8 +3,6 @@ _Effective against: 802.1x-2010 (Device Configuration B only), 802.1x-2004, 802.
 
 In a Rogue Gateway attack, the attacker impersonates the authenticator in order to force the supplicant to perform EAP authentication with the attacker. This provides the attacker with a set of hashes that can be cracked to obtain plaintext credentials. These plaintext credentials can then be used to authenticate with the network using the Bait n Switch attack, effectively bypassing port-security without using a bridge.
 
-When used with Device Configuration B, the Rogue Gateway Attack can be used to bypass 802.1x-2010 cases where weak EAP methods are used (note that this has not been tested against MACsec implemented with PSK).
-
 Begin connecting your rogue device between the supplicant and authenticator as described in [Device Placement](https://github.com/humberan/SilentbridgeRaspberryPi/wiki/Device-Placement-and-Terminology).
 
 Next, connect to your device using your side channel (see: [Software Setup](https://github.com/s0lst1c3/silentbridge/wiki/Software-Setup)).
