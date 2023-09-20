@@ -1,7 +1,7 @@
 ## Classic 802.1x Bypass
 _Effective against: 802.1x-2004, 802.1x-2001_
 
-The classic 802.1x bypass is by far the simplest to perform, and is effective against 802.1x-2004 and 802.1x-2001 using either Device Configuration A or Device Configuration B.
+The classic 802.1x bypass is by far the simplest to perform, and is effective against 802.1x-2004 and 802.1x-2001.
 
 ### Step 1 - Passive Bypass
 
