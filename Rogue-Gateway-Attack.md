@@ -30,9 +30,9 @@ Then, use the --rogue-gateway command to perform the rogue gateway attack:
 
 `./silentbridge --rogue-gateway --upstream eno1 --client-mac 38:60:77:d0:ef:0b --phy eno2 --switch-mac 00:42:5a:87:57:85 --netmask 255.255.255.0 --gw-ip 192.168.1.1`
 
-When finished, hit CTRL+C to terminate the attack. Then use the --reset command to restore the classic 802.1x bypass (Passive sniffing only):
+When finished, hit CTRL+C to terminate the attack. Then use the --reset command to restore the classic 802.1x bypass (Passive bypass only):
 
-FOr exemple:
+For exemple:
 
 `./silentbridge --reset --bridge br0 --upstream eno1 --phy eno2`
 
