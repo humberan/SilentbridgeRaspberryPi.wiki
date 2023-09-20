@@ -18,7 +18,7 @@ Added hostapd-2.6 to the project and applied [hostapd-wpe.patch](https://github.
 
 Hostapd-wpe now use a fix configuration file located in /tmp/hostapd-wpe.conf. You'll need to modify this file from now on.
 
-Packets sent and received by the hostapd are now sent and received using the bridge interface. Many issues were encountered when using Phy as originally designed in Silentbridge, which I cannot explain. 
+Packets sent and received by the hostapd are now sent and received using the bridge interface. Many issues were encountered when using Phy as originally designed in Silentbridge, which I cannot explain (Another way to do it could be to remove the bridge entirely and use interface Phy instead).
 
 ### Bait & Switch
 
