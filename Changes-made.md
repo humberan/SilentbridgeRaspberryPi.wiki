@@ -1,4 +1,4 @@
-Here is a list of changes made compared to the original project. 
+Here is a list of changes made to the original project. 
 
 This page aims at making it easier to improve and rework on the project later. It also aims at explaining some of the implementation choices I made.
 
@@ -22,7 +22,14 @@ Packets sent and received by the hostapd are now sent and received using the bri
 
 ### Bait & Switch
 
-The attack now completely destroy the bridge.
+The attack now completely destroy the bridge. Only upstream is up with client IP and MAC address.
+
+I'm letting the kernel automatically configure a route to communicate with the subnet. It's the cleaner way I found to make it work, but there's still a function to calculate the subnet using the gateway IP and the Netmask, if the user needs to manually set a route.
+
+### --reset
+
+Added clear_trace function to restore a working passive bridge.
+
 
 
 
